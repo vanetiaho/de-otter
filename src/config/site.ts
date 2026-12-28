@@ -67,22 +67,38 @@ export const allProjects: PinnedProject[] = [
     pinned: true,
   },
   {
+    repo: 'splendor',
+    title: 'Splendor',
+    description:
+      'A Java implementation of the board game Splendor, with 1 shared rule engine powering both a console client and a web client, plus 3 tiers of AI opponents built with the Strategy pattern.',
+    tags: ['Java', 'JavaScript', 'Docker', 'AI'],
+    github: 'https://splendor-coral.vercel.app/',
+    pinned: true,
+  },
+  {
+    repo: 'datAI',
+    title: 'datAI',
+    description:
+      'An AI-powered Telegram travel planning bot that generates group itineraries while balancing conflicting preferences, budgets, and travel constraints. Explores and evaluates different multi-agent planning architectures, with automated plan validation, security guardrails, and benchmark-based performance testing.',
+    tags: ['Python', 'AI', 'LLM', 'Multi-Agent Systems', 'Telegram Bot', 'Gemini'],
+    github: 'https://github.com/yinasaurus/datAI',
+    pinned: true,
+  },
+  {
     repo: 'loanprocessingplatform',
     title: 'Loan.ly',
     description:
       'A microservices loan processing platform demonstrating 3 enterprise integration patterns. Orchestrated credit assessment, parallel-aggregated admin review, and event-driven repayment tracking. Built with 8 services behind a Kong API gateway, using REST, gRPC, and RabbitMQ.',
     tags: ['Python', 'JavaScript', 'Microservices', 'Docker', 'OutSystems'],
     github: 'https://github.com/vanetiaho/LoanProcessingPlatform',
-    pinned: true,
   },
   {
-    repo: 'splendor',
-    title: 'Splendor',
+    repo: 'ConnectSphere',
+    title: 'ConnectSphere',
     description:
-      'A Java implementation of the board game Splendor, with 1 shared rule engine powering both a console client and a web client, plus 3 tiers of AI opponents built with the Strategy pattern.',
-    tags: ['Java', 'JavaScript', 'Docker', 'AI'],
-    github: 'https://github.com/vanetiaho/splendor',
-    pinned: true,
+      'A full-stack event planning and venue booking system that streamlines event requests, coordinator assignments, venue reservations, equipment management, safety approvals, and attendee registration, with role-based access control and real-time status updates.',
+    tags: ['React', 'JavaScript', 'Node.js', 'Express', 'Supabase', 'PostgreSQL'],
+    github: 'https://github.com/yinasaurus/ConnectSphere',
   },
   {
     repo: 'ewaste',
