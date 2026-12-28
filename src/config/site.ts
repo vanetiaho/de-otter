@@ -62,7 +62,7 @@ export const allProjects: PinnedProject[] = [
     title: 'Buddi',
     description:
       "A healthcare app designed to support people with anorexia during meals. Patients can choose a 3D companion whose appearance changes based on their engagement, without using calories, scores, or punishment. The app also includes a clinician dashboard with AI-assisted meal reviews and care reminders.",
-    tags: ['React', 'Expo', 'AI'],
+    tags: ['JavaScript', 'React', 'Expo', 'Node.js', 'Express', 'AI'],
     github: 'https://github.com/yinasaurus/hack-for-humanity',
     pinned: true,
   },
@@ -71,7 +71,7 @@ export const allProjects: PinnedProject[] = [
     title: 'Splendor',
     description:
       'A Java implementation of the board game Splendor, with 1 shared rule engine powering both a console client and a web client, plus 3 tiers of AI opponents built with the Strategy pattern.',
-    tags: ['Java', 'JavaScript', 'Docker', 'AI'],
+    tags: ['Java', 'JavaScript', 'AI', 'Docker'],
     github: 'https://splendor-coral.vercel.app/',
     pinned: true,
   },
@@ -80,7 +80,7 @@ export const allProjects: PinnedProject[] = [
     title: 'datAI',
     description:
       'An AI-powered Telegram travel planning bot that generates group itineraries while balancing conflicting preferences, budgets, and travel constraints. Explores and evaluates different multi-agent planning architectures, with automated plan validation, security guardrails, and benchmark-based performance testing.',
-    tags: ['Python', 'AI', 'LLM', 'Multi-Agent Systems', 'Telegram Bot', 'Gemini'],
+    tags: ['Python', 'AI', 'LLM', 'Multi-Agent Systems', 'Telegram Bot'],
     github: 'https://github.com/yinasaurus/datAI',
     pinned: true,
   },
@@ -89,7 +89,7 @@ export const allProjects: PinnedProject[] = [
     title: 'Loan.ly',
     description:
       'A microservices loan processing platform demonstrating 3 enterprise integration patterns. Orchestrated credit assessment, parallel-aggregated admin review, and event-driven repayment tracking. Built with 8 services behind a Kong API gateway, using REST, gRPC, and RabbitMQ.',
-    tags: ['Python', 'JavaScript', 'Microservices', 'Docker', 'OutSystems'],
+    tags: ['Python', 'JavaScript', 'Microservices', 'SQL', 'Docker', 'OutSystems'],
     github: 'https://github.com/vanetiaho/LoanProcessingPlatform',
   },
   {
@@ -97,7 +97,7 @@ export const allProjects: PinnedProject[] = [
     title: 'ConnectSphere',
     description:
       'A full-stack event planning and venue booking system that streamlines event requests, coordinator assignments, venue reservations, equipment management, safety approvals, and attendee registration, with role-based access control and real-time status updates.',
-    tags: ['React', 'JavaScript', 'Node.js', 'Express', 'Supabase', 'PostgreSQL'],
+    tags: ['JavaScript', 'React', 'Node.js', 'Express', 'SQL', 'Supabase'],
     github: 'https://github.com/yinasaurus/ConnectSphere',
   },
   {
@@ -105,7 +105,7 @@ export const allProjects: PinnedProject[] = [
     title: 'ChipCycle',
     description:
       'A platform that helps reduce e-waste by giving used laptops a fair market price using a Random Forest model. It also recommends suitable tech products, such as desktop parts, keyboards, phones, and iPads, based on what users need and their budget. The system uses a React chat interface connected to a Flask backend.',
-    tags: ['Python', 'Flask', 'React', 'Machine Learning'],
+    tags: ['Python', 'JavaScript', 'React', 'Flask', 'Machine Learning'],
     github: 'https://github.com/yinasaurus/e-waste',
   },
   {
@@ -113,7 +113,7 @@ export const allProjects: PinnedProject[] = [
     title: 'Map N Mug',
     description:
       'A Vue + Supabase web app for finding study-friendly cafés. Filter by WiFi, noise, and outlet availability, with a live map, crowd-level updates, reviews, and a gamified rewards system.',
-    tags: ['Vue', 'JavaScript', 'Supabase', 'Google Maps API'],
+    tags: ['JavaScript', 'Vue', 'Supabase', 'Google Maps API'],
     github: 'https://github.com/vanetiaho/wad22',
   },
   {
@@ -121,7 +121,7 @@ export const allProjects: PinnedProject[] = [
     title: 'DejaView',
     description:
       'An AI-powered Chrome extension that passively tracks clothing you browse online, builds a personal fashion closet, and uses generative AI to recommend complementary outfits with virtual try-on.',
-    tags: ['JavaScript', 'Chrome Extension', 'AI'],
+    tags: ['JavaScript', 'React', 'AI', 'Chrome Extension'],
     github: 'https://github.com/vanetiaho/dejaview',
   },
 ]
